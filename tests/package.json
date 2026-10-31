@@ -1,0 +1,13 @@
+{
+  "name": "exhfsm-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node syntax.mjs && node run.mjs && node run.mjs debug.lua && node run.mjs client-debug.lua",
+    "benchmark": "node run.mjs benchmark.lua"
+  },
+  "devDependencies": {
+    "playwright": "^1.63.0",
+    "wasmoon": "1.16.0"
+  }
+}
